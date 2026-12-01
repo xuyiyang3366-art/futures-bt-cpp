@@ -1,6 +1,6 @@
 # futures-bt-cpp — 撮合核（C++）
 
-这是 Python 项目 `futures-bt` 的**并列项目**，单独作为一个 GitHub 仓库推送。
+这是和`futures-bt` 的**并列项目**
 
 ## 范围（这次统一修改后的口径）
 
